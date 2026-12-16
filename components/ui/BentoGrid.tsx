@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Image from "next/image";
 import { IoCopyOutline } from "react-icons/io5";
 
@@ -58,6 +58,12 @@ export const BentoGridItem = ({
 
   const [copied, setCopied] = useState(false);
 
+  useEffect(() => {
+    if (!copied) return;
+    const timer = setTimeout(() => setCopied(false), 4000);
+    return () => clearTimeout(timer);
+  }, [copied]);
+
   const defaultOptions = {
     loop: copied,
     autoplay: copied,
@@ -69,7 +75,9 @@ export const BentoGridItem = ({
 
   const handleCopy = () => {
     const text = SOCIAL_LINKS.email;
-    navigator.clipboard.writeText(text);
+    if (navigator?.clipboard?.writeText) {
+      navigator.clipboard.writeText(text);
+    }
     setCopied(true);
   };
 
@@ -77,7 +85,7 @@ export const BentoGridItem = ({
     <div
       className={cn(
         // remove p-4 rounded-3xl dark:bg-black dark:border-white/[0.2] bg-white  border border-transparent, add border border-white/[0.1] overflow-hidden relative
-        "row-span-1 relative overflow-hidden rounded-3xl border border-white/[0.1] group/bento hover:shadow-xl transition duration-200 shadow-input dark:shadow-none justify-between flex flex-col space-y-4",
+        "row-span-1 relative overflow-hidden rounded-3xl border border-white/[0.1] hover:border-[#3B82F6]/35 group/bento hover:shadow-xl transition duration-200 shadow-input dark:shadow-none justify-between flex flex-col space-y-4",
         className
       )}
       style={{
@@ -117,8 +125,16 @@ export const BentoGridItem = ({
           )}
         </div>
         {id === 6 && (
-          // add background animation , remove the p tag
-          <BackgroundGradientAnimation>
+          <BackgroundGradientAnimation
+            gradientBackgroundStart="rgb(8, 22, 68)"
+            gradientBackgroundEnd="rgb(0, 5, 28)"
+            firstColor="37, 99, 235"
+            secondColor="245, 183, 39"
+            thirdColor="56, 189, 248"
+            fourthColor="29, 78, 216"
+            fifthColor="217, 119, 6"
+            pointerColor="96, 165, 250"
+          >
             <div className="absolute z-50 inset-0 flex items-center justify-center text-white font-bold px-4 pointer-events-none text-3xl text-center md:text-4xl lg:text-7xl"></div>
           </BackgroundGradientAnimation>
         )}
@@ -163,21 +179,21 @@ export const BentoGridItem = ({
                 {leftLists.map((item, i) => (
                   <span
                     key={i}
-                    className="lg:py-4 lg:px-3 py-2 px-3 text-xs lg:text-sm opacity-75 
-                    lg:opacity-100 rounded-lg text-center bg-[#10132E] whitespace-nowrap"
+                    className="lg:py-4 lg:px-3 py-2 px-3 text-xs lg:text-sm opacity-85 
+                    lg:opacity-100 rounded-lg text-center bg-[#0D1433] border border-[#3B82F6]/20 text-blue-100 whitespace-nowrap"
                   >
                     {item}
                   </span>
                 ))}
-                <span className="lg:py-4 lg:px-3 py-4 px-3 rounded-lg text-center bg-[#10132E]"></span>
+                <span className="lg:py-4 lg:px-3 py-4 px-3 rounded-lg text-center bg-[#0D1433] border border-[#3B82F6]/10"></span>
               </div>
               <div className="flex flex-col gap-3 md:gap-3 lg:gap-6">
-                <span className="lg:py-4 lg:px-3 py-4 px-3 rounded-lg text-center bg-[#10132E]"></span>
+                <span className="lg:py-4 lg:px-3 py-4 px-3 rounded-lg text-center bg-[#0D1433] border border-[#F5B727]/10"></span>
                 {rightLists.map((item, i) => (
                   <span
                     key={i}
-                    className="lg:py-4 lg:px-3 py-2 px-3 text-xs lg:text-sm opacity-75 
-                    lg:opacity-100 rounded-lg text-center bg-[#10132E] whitespace-nowrap"
+                    className="lg:py-4 lg:px-3 py-2 px-3 text-xs lg:text-sm opacity-85 
+                    lg:opacity-100 rounded-lg text-center bg-[#0D1433] border border-[#F5B727]/20 text-blue-100 whitespace-nowrap"
                   >
                     {item}
                   </span>

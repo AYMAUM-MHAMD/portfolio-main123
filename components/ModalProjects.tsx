@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect } from "react";
 import Image from "next/image";
 import { FaLocationArrow } from "react-icons/fa6";
 
@@ -19,6 +20,15 @@ type ModalProjectsProps = {
 };
 
 const ModalProjects = ({ isOpen, onClose, project }: ModalProjectsProps) => {
+  useEffect(() => {
+    if (!isOpen) return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onClose();
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [isOpen, onClose]);
+
   if (!isOpen || !project) return null;
 
   const handleOverlayClick = (e: React.MouseEvent<HTMLDivElement>) => {
@@ -48,12 +58,12 @@ const ModalProjects = ({ isOpen, onClose, project }: ModalProjectsProps) => {
       onClick={handleOverlayClick}
       className="fixed inset-0 bg-black bg-opacity-70 flex justify-center items-center z-[6000] p-4"
     >
-      <div className="bg-[#13162D] text-white p-6 sm:p-8 rounded-2xl w-[90vw] max-w-2xl relative shadow-lg border border-white/[0.1] text-start">
+      <div className="bg-[#060B24] text-white p-6 sm:p-8 rounded-2xl w-[90vw] max-w-2xl relative shadow-[0_20px_50px_rgba(37,99,235,0.2)] border border-[#3B82F6]/25 text-start">
         <button
           type="button"
           onClick={onClose}
           aria-label="إغلاق نافذة المشروع"
-          className="absolute top-4 left-4 text-white text-3xl font-bold hover:text-purple transition-colors"
+          className="absolute top-4 left-4 text-white text-3xl font-bold hover:text-[#F5B727] transition-colors"
         >
           &times;
         </button>
@@ -77,7 +87,7 @@ const ModalProjects = ({ isOpen, onClose, project }: ModalProjectsProps) => {
           {project.iconLists.map((icon: string, index: number) => (
             <div
               key={index}
-              className="border border-white/[.2] rounded-full bg-black w-10 h-10 flex justify-center items-center"
+              className="border border-[#3B82F6]/30 rounded-full bg-black w-10 h-10 flex justify-center items-center"
             >
               <Image
                 src={icon}
@@ -96,7 +106,7 @@ const ModalProjects = ({ isOpen, onClose, project }: ModalProjectsProps) => {
             target={isInternalHash ? undefined : "_blank"}
             rel={isInternalHash ? undefined : "noopener noreferrer"}
             onClick={handleLinkClick}
-            className="flex items-center text-purple font-semibold hover:underline"
+            className="flex items-center text-[#F5B727] font-semibold hover:text-[#FCD34D] hover:underline"
           >
             {isInternalHash ? "تواصل بخصوص المشروع" : "زيارة الموقع المباشر"}
             <FaLocationArrow className="ms-2 rtl:-scale-x-100" />

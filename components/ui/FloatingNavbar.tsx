@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
+import Image from "next/image";
 import {
   motion,
   AnimatePresence,
@@ -47,6 +48,7 @@ export const FloatingNav = ({
         document.getElementById(item.link.replace("#", ""))
       );
       const scrollPosition = window.scrollY + 200; // Adjust offset for Navbar
+      let matched = "";
 
       sections.forEach((section, idx) => {
         if (section) {
@@ -57,13 +59,16 @@ export const FloatingNav = ({
             scrollPosition >= sectionTop &&
             scrollPosition < sectionTop + sectionHeight
           ) {
-            setActiveSection(navItems[idx].link);
+            matched = navItems[idx].link;
           }
         }
       });
+
+      setActiveSection(matched);
     };
 
-    window.addEventListener("scroll", handleScroll);
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, [navItems]);
 
@@ -74,45 +79,78 @@ export const FloatingNav = ({
         animate={{ y: visible ? 0 : -100, opacity: visible ? 1 : 0 }}
         transition={{ duration: 0.2 }}
         className={cn(
-          "flex max-w-[92vw] sm:max-w-fit md:min-w-[70vw] lg:min-w-fit fixed z-[5000] top-10 inset-x-0 mx-auto px-5 sm:px-10 py-4 sm:py-5 rounded-lg border border-black/.1 shadow-[0px_2px_3px_-1px_rgba(0,0,0,0.1),0px_1px_0px_0px_rgba(25,28,33,0.02),0px_0px_0px_1px_rgba(25,28,33,0.08)] items-center justify-center gap-4 sm:gap-6",
+          "flex max-w-[94vw] sm:max-w-fit md:min-w-[65vw] lg:min-w-fit fixed z-[5000] top-6 sm:top-8 inset-x-0 mx-auto px-4 sm:px-7 py-3 sm:py-3.5 rounded-2xl shadow-[0_8px_32px_rgba(37,99,235,0.16)] items-center justify-center gap-3 sm:gap-6",
           className
         )}
         style={{
           backdropFilter: "blur(16px) saturate(180%)",
-          backgroundColor: "rgba(17, 25, 40, 0.75)",
-          borderRadius: "12px",
-          border: "1px solid rgba(255, 255, 255, 0.125)",
+          backgroundColor: "rgba(6, 11, 34, 0.82)",
+          border: "1px solid rgba(59, 130, 246, 0.25)",
         }}
       >
-        {navItems.map((navItem, idx) => (
-          <Link
-            key={`link=${idx}`}
-            href={navItem.link}
-            scroll={false} // مهم! منع السلوك الافتراضي
-            onClick={(e) => {
-              e.preventDefault();
-              const target = document.getElementById(
-                navItem.link.replace("#", "")
-              );
-              if (target) {
-                window.scrollTo({
-                  top: target.offsetTop - 140, // مراعاة ارتفاع Navbar
-                  behavior: "smooth",
-                });
-              }
-            }}
-            className={cn(
-              "relative dark:text-neutral-50 items-center flex gap-1 text-neutral-600 dark:hover:text-neutral-300 hover:text-neutral-500 transition-colors whitespace-nowrap",
-              activeSection === navItem.link &&
-                "text-purple dark:text-purple font-semibold"
-            )}
-          >
-            <span className="block sm:hidden">{navItem.icon}</span>
-            <span className="text-xs sm:text-sm !cursor-pointer">
-              {navItem.name}
-            </span>
-          </Link>
-        ))}
+        <Link
+          href="#hero"
+          scroll={false}
+          aria-label="العودة إلى أعلى الصفحة"
+          onClick={(e) => {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          }}
+          className="flex items-center gap-2 shrink-0 group"
+        >
+          <div className="relative h-8 w-8 sm:h-9 sm:w-9 rounded-lg overflow-hidden border border-[#3B82F6]/35 group-hover:border-[#F5B727]/70 transition-colors bg-[#000319]">
+            <Image
+              src="/My favorite icon.png"
+              alt="شعار أيمن الدرسي AD"
+              fill
+              sizes="36px"
+              className="object-contain p-0.5"
+              priority
+            />
+          </div>
+          <span className="hidden md:inline-block text-sm font-bold text-white group-hover:text-[#F5B727] transition-colors">
+            أيمن الدرسي
+          </span>
+        </Link>
+
+        <span className="h-5 w-px bg-white/15 shrink-0" aria-hidden="true" />
+
+        {navItems.map((navItem, idx) => {
+          const isActive = activeSection === navItem.link;
+          return (
+            <Link
+              key={`link=${idx}`}
+              href={navItem.link}
+              scroll={false}
+              onClick={(e) => {
+                e.preventDefault();
+                const target = document.getElementById(
+                  navItem.link.replace("#", "")
+                );
+                if (target) {
+                  window.scrollTo({
+                    top: target.offsetTop - 140,
+                    behavior: "smooth",
+                  });
+                }
+              }}
+              className={cn(
+                "relative items-center flex gap-1 text-[#E4ECFF]/85 hover:text-white transition-colors whitespace-nowrap py-1",
+                isActive && "text-[#F5B727] hover:text-[#FCD34D] font-semibold"
+              )}
+            >
+              {navItem.icon && (
+                <span className="block sm:hidden">{navItem.icon}</span>
+              )}
+              <span className="text-xs sm:text-sm cursor-pointer">
+                {navItem.name}
+              </span>
+              {isActive && (
+                <span className="absolute -bottom-1 inset-x-0 h-[2px] rounded-full bg-gradient-to-r from-[#3B82F6] to-[#F5B727]" />
+              )}
+            </Link>
+          );
+        })}
       </motion.div>
     </AnimatePresence>
   );

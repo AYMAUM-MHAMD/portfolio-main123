@@ -78,7 +78,7 @@ const RecentProjects = () => {
                   {item.iconLists.map((icon, index) => (
                     <div
                       key={index}
-                      className="border border-white/[.2] rounded-full bg-black lg:w-10 lg:h-10 w-8 h-8 flex justify-center items-center"
+                      className="border border-[#3B82F6]/30 rounded-full bg-black lg:w-10 lg:h-10 w-8 h-8 flex justify-center items-center"
                       style={{
                         transform: `translateX(${5 * index + 2}px)`,
                       }}
@@ -95,12 +95,12 @@ const RecentProjects = () => {
                 </div>
 
                 <div className="flex justify-center items-center">
-                  <p className="flex lg:text-lg md:text-xs text-sm text-purple">
+                  <p className="flex lg:text-lg md:text-xs text-sm text-[#F5B727] font-medium">
                     تفاصيل المشروع
                   </p>
                   <FaLocationArrow
                     className="ms-3 rtl:-scale-x-100"
-                    color="#CBACF9"
+                    color="#F5B727"
                   />
                 </div>
               </div>

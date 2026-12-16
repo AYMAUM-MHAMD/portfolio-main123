@@ -19,6 +19,11 @@ export const metadata: Metadata = {
   title: "أيمن الدرسي | مطور برمجيات متكامل (Full-Stack)",
   description:
     "معرض أعمالي في تطوير تطبيقات الويب والموبايل والمنصات والمتاجر الإلكترونية المتكاملة باستخدام Next.js و React Native و Node.js و PostgreSQL و Vendure.",
+  icons: {
+    icon: "/My%20favorite%20icon.png",
+    shortcut: "/My%20favorite%20icon.png",
+    apple: "/My%20favorite%20icon.png",
+  },
 };
 
 export default function RootLayout({
@@ -28,11 +33,8 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ar" dir="rtl" suppressHydrationWarning>
-      <head>
-        <link rel="icon" href="/icon.png?v=1" type="image/png" />
-      </head>
       <body
-        className={`${ibmPlexSansArabic.className} ${ibmPlexSansArabic.variable} ${inter.variable}`}
+        className={`${ibmPlexSansArabic.className} ${ibmPlexSansArabic.variable} ${inter.variable} bg-black-100 text-white antialiased`}
       >
         <ThemeProvider
           attribute="class"

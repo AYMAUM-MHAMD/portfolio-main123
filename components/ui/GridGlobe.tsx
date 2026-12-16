@@ -6,7 +6,7 @@ const World = dynamic(() => import("./Globe").then((m) => m.World), {
   ssr: false,
 });
 
-const GLOBE_COLORS = ["#06b6d4", "#3b82f6", "#6366f1"];
+const GLOBE_COLORS = ["#3b82f6", "#f5b727", "#38bdf8"];
 
 const GridGlobe = () => {
   const globeConfig = useMemo(

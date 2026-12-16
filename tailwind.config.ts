@@ -43,8 +43,16 @@ const config = {
         },
         blue: {
           "100": "#E4ECFF",
+          brand: "#2563EB",
+          glow: "#3B82F6",
+          light: "#60A5FA",
         },
-        purple: "#CBACF9",
+        gold: {
+          DEFAULT: "#F5B727",
+          light: "#FCD34D",
+          dark: "#D97706",
+        },
+        purple: "#F5B727",
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",

@@ -31,19 +31,31 @@ const Footer = () => {
           href={SOCIAL_LINKS.mailto}
           target="_blank"
           rel="noopener noreferrer"
+          className="mt-2 md:mt-6"
         >
           <MagicButton
             title="لنتواصل الآن"
-            icon={<FaLocationArrow className="rtl:-scale-x-100" />}
+            icon={<FaLocationArrow className="rtl:-scale-x-100 text-[#F5B727]" />}
             position="right"
           />
         </a>
       </div>
 
-      <div className="flex mt-16 md:flex-row flex-col justify-between items-center gap-6 relative z-10">
-        <p className="md:text-base text-sm md:font-normal font-light text-white-200">
-          جميع الحقوق محفوظة © {new Date().getFullYear()} أيمن الدرسي
-        </p>
+      <div className="flex mt-16 md:flex-row flex-col justify-between items-center gap-6 relative z-10 border-t border-white/[0.08] pt-8">
+        <div className="flex items-center gap-3">
+          <div className="relative h-9 w-9 rounded-lg overflow-hidden border border-[#3B82F6]/35 bg-[#000319] shrink-0">
+            <Image
+              src="/My favorite icon.png"
+              alt="شعار أيمن الدرسي AD"
+              fill
+              sizes="36px"
+              className="object-contain p-0.5"
+            />
+          </div>
+          <p className="md:text-base text-sm md:font-normal font-light text-white-200">
+            جميع الحقوق محفوظة © {new Date().getFullYear()} أيمن الدرسي
+          </p>
+        </div>
 
         <div className="flex items-center md:gap-3 gap-4">
           {socialMedia.map((info) => (
@@ -55,7 +67,7 @@ const Footer = () => {
               title={info.name}
               aria-label={info.name}
             >
-              <div className="w-10 h-10 cursor-pointer flex justify-center items-center backdrop-filter backdrop-blur-lg saturate-180 bg-opacity-75 bg-black-200 rounded-lg border border-black-300 hover:border-purple/60 transition-colors">
+              <div className="w-10 h-10 cursor-pointer flex justify-center items-center backdrop-filter backdrop-blur-lg saturate-180 bg-opacity-75 bg-black-200 rounded-lg border border-[#3B82F6]/25 hover:border-[#F5B727]/70 hover:shadow-[0_0_16px_rgba(245,183,39,0.2)] transition-all">
                 <Image
                   src={info.img}
                   alt={info.name}
