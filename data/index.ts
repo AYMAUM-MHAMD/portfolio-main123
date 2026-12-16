@@ -214,17 +214,17 @@ export const socialMedia = [
   },
   {
     id: 2,
-    img: "/git.svg",
-    link: "https://github.com/AYMAUM-MHAMD",
+    img: "/WhatsAppp.svg",
+    link: "https://api.whatsapp.com/send?phone=+2180942916354",
   },
   {
     id: 3,
-    img: "/Up.svg",
-    link: "https://www.upwork.com/freelancers/~01615fd056792a4cb0",
+    img: "/Facebook.svg",
+    link: "#",
   },
   {
     id: 4,
-    img: "/link.svg",
-    link: "https://www.linkedin.com/in/%D8%A3%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%D9%8A-9422b1253/",
+    img: "/Messanger.svg",
+    link: "#",
   },
 ];

@@ -25,8 +25,12 @@ const Footer = () => {
           Reach out to me today and let&apos;s discuss how I can help you
           achieve your goals.
         </p>
-        <Link
-          href="https://forms.gle/RK4YmjS6G598pKGH8" // استبدل هذا بالرابط الخاص بالنموذج
+        {/* href="https://forms.gle/RK4YmjS6G598pKGH8"  
+          target="_blank" // لفتح الرابط في نافذة جديدة
+          rel="noopener noreferrer"
+        */}
+        <a 
+          href="mailto:aemnaldrce@gmail.com" // استبدل هذا بالرابط الخاص بالنموذج
           target="_blank" // لفتح الرابط في نافذة جديدة
           rel="noopener noreferrer"
         >
@@ -35,7 +39,7 @@ const Footer = () => {
             icon={<FaLocationArrow />}
             position="right"
           />
-        </Link>
+        </a>
       </div>
       <div className="flex mt-16 md:flex-row flex-col justify-between items-center">
         <p className="md:text-base text-sm md:font-normal font-light">
