@@ -220,11 +220,11 @@ export const socialMedia = [
   {
     id: 3,
     img: "/Facebook.svg",
-    link: "#",
+    link: "https://www.facebook.com/aemnaldrc",
   },
   {
     id: 4,
     img: "/Messanger.svg",
-    link: "#",
+    link: "https://m.me/aemnaldrc",
   },
 ];
