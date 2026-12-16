@@ -5,7 +5,6 @@ export const SOCIAL_LINKS = {
   whatsappNumber: "+2180942916354",
   whatsapp: "https://api.whatsapp.com/send?phone=+2180942916354",
   facebook: "https://www.facebook.com/aemnaldrc",
-  messenger: "https://m.me/aemnaldrc",
 } as const;
 
 export const navItems = [
@@ -81,33 +80,33 @@ export const gridItems = [
 export const projects = [
   {
     id: 1,
-    title: "منصة تجارة إلكترونية متكاملة — Next.js و Vendure",
-    des: "متجر إلكتروني متعدد البائعين بواجهة Next.js سريعة ومحرك Vendure خلفي مدعوم بقاعدة بيانات PostgreSQL وبوابات الدفع والشحن.",
-    img: "/p1.svg",
+    title: "منصة تجارة إلكترونية — Next.js",
+    des: "متجر إلكتروني ديناميكي بواجهة Next.js سريعة ومحرك خلفي للمنتجات والطلبات، مع دعم المخزون وبوابات الدفع والشحن وتجربة شراء سلسة.",
+    img: "/ecommerce-store.JPEG",
     iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/dock.svg", "/fm.svg"],
     link: "#contact",
   },
   {
     id: 2,
-    title: "تطبيق تسوق للموبايل — React Native و Node.js",
-    des: "تطبيق متكامل لنظامي iOS و Android مرتبط لحظياً بالمتجر والمخزون عبر Node.js و GraphQL مع إشعارات فورية وتتبع الطلبات.",
-    img: "/p2.svg",
+    title: "تطبيق تسوق للجوال — React Native",
+    des: "تطبيق تجارة إلكترونية لنظامي iOS و Android مرتبط لحظياً بالمتجر والمخزون عبر Node.js و GraphQL مع إشعارات فورية وتتبع الطلبات.",
+    img: "/mobile-shopping-app.JPEG",
     iconLists: ["/re.svg", "/ts.svg", "/tail.svg", "/stream.svg", "/c.svg"],
     link: "#contact",
   },
   {
     id: 3,
-    title: "نظام إدارة الطلبات والمخزون — Node.js و PostgreSQL",
-    des: "لوحة تحكم احترافية لإدارة المنتجات والفواتير والتقارير المالية بصلاحيات متقدمة وأداء مستقر لقواعد البيانات الكبيرة.",
-    img: "/p3.svg",
+    title: "إدارة متاجر ومخزون — Node.js",
+    des: "نظام خلفي ولوحة إدارة لمتابعة الطلبات والفروع والمخزون والأسعار في الوقت الفعلي بقاعدة بيانات PostgreSQL وصلاحيات منظمة.",
+    img: "/inventory-dashboard.JPEG",
     iconLists: ["/next.svg", "/ts.svg", "/tail.svg", "/dock.svg", "/c.svg"],
     link: "#contact",
   },
   {
     id: 4,
-    title: "واجهة متجر تفاعلية ثلاثية الأبعاد — Next.js و Three.js",
-    des: "تجربة عرض منتجات تفاعلية عالية السلاسة تجمع بين رسوميات Three.js وحركات GSAP مع تحسين كامل للسرعة وتجربة المستخدم.",
-    img: "/p4.svg",
+    title: "موقع ديناميكي للأعمال — Next.js",
+    des: "موقع ويب ديناميكي متجاوب بـ Next.js و Tailwind CSS لإبراز الخدمات والمنتجات وتحويل الزوار إلى عملاء مع أداء عالٍ وتوافق RTL.",
+    img: "/dynamic-business-web.JPEG",
     iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/three.svg", "/gsap.svg"],
     link: "#contact",
   },
@@ -116,38 +115,38 @@ export const projects = [
 export const testimonials = [
   {
     quote:
-      "أنقذ أيمن مشروعنا بالكامل! خبرته العميقة في Next.js و Vendure كانت عاملاً حاسماً في نجاح متجرنا الإلكتروني. عمل احترافي وسرعة استجابة رائعة.",
-    name: "جيسون مارتينيز",
-    title: "مؤسس متجر إلكتروني",
-    img: "/avatar/Jason Martinez.png",
+      "أنجز أيمن متجرنا الإلكتروني بكفاءة عالية وسرعة استجابة ممتازة، وضبط تجربة الشراء وطرق الدفع المحلية بما يناسب عملاءنا في ليبيا.",
+    name: "محمود الفيتوري",
+    title: "صاحب متجر إلكتروني — بنغازي",
+    img: "/avatar/Mahmoud Al-Fitouri.png",
   },
   {
     quote:
-      "كان العمل مع أيمن سلساً واحترافياً للغاية. استطاع تحويل فكرتنا إلى متجر إلكتروني متكامل بأحدث التقنيات وبأداء ممتاز.",
-    name: "أليسون رايت",
-    title: "مديرة مشاريع رقمية",
-    img: "/avatar/Alison Wright.png",
+      "فهم أيمن تفاصيل عملنا من أول جلسة وحوّل فكرتنا إلى منصة متكاملة بواجهة عصرية سلسة وأداء سريع على الجوال والكمبيوتر.",
+    name: "سالم الزوي",
+    title: "مدير مشروع تجاري — طرابلس",
+    img: "/avatar/Salem Al-Zawi.png",
   },
   {
     quote:
-      "أيمن مطور موهوب ومتمرس؛ بنى لنا تطبيق موبايل احترافياً باستخدام React Native وربطه بسلاسة تامة مع متجرنا ونظام الطلبات.",
-    name: "دانيال هوفر",
-    title: "رائد أعمال تقني",
-    img: "/avatar/Daniel Hoover.png",
+      "تعاون مريح والتزام واضح بالمواعيد؛ بنى لنا نظام إدارة ومتابعة طلبات ومخزون ساعد فريقنا على تنظيم العمل وتقليل الأخطاء اليومية.",
+    name: "عمر المنصوري",
+    title: "مسؤول عمليات — مصراتة",
+    img: "/avatar/Omar Al-Mansouri.png",
   },
   {
     quote:
-      "أبهرنا أيمن بجودة الكود وسرعة التنفيذ. تمكن من إدارة مشروع ضخم باستخدام Next.js و Vendure باحترافية عالية والتزام كامل بالموعد.",
-    name: "ميغان ستون",
-    title: "مديرة العمليات التقنية",
-    img: "/avatar/Megan Stone.png",
+      "أعجبنا حرص أيمن على التفاصيل والوضوح الفني في كل مرحلة؛ سلمنا موقعاً تعريفياً سريعاً ومنسقاً بالكامل باللغة العربية يعكس هوية مكتبنا.",
+    name: "طارق الشريف",
+    title: "مدير مكتب خدمات — بنغازي",
+    img: "/avatar/Tariq Al-Sharif.png",
   },
   {
     quote:
-      "تجربتنا مع أيمن فاقت كل التوقعات. فهم متطلباتنا بسرعة وقدّم حلولاً برمجية قوية في Node.js و PostgreSQL ساعدت في توسع أعمالنا.",
-    name: "كريستوفر بلاك",
-    title: "مدير تطوير الأعمال",
-    img: "/avatar/Christopher Black.png",
+      "خبرته في تطوير الواجهات والأنظمة الخلفية ظهرت بوضوح في استقرار المنصة وسهولة إدارتها، وكان متعاوناً جداً حتى بعد الإطلاق.",
+    name: "وليد البرعصي",
+    title: "مؤسس علامة تجارية — البيضاء",
+    img: "/avatar/Waleed Al-Barghathi.png",
   },
 ];
 
@@ -233,11 +232,5 @@ export const socialMedia = [
     name: "صفحة فيسبوك",
     img: "/Facebook.svg",
     link: SOCIAL_LINKS.facebook,
-  },
-  {
-    id: 4,
-    name: "ماسنجر",
-    img: "/Messanger.svg",
-    link: SOCIAL_LINKS.messenger,
   },
 ];

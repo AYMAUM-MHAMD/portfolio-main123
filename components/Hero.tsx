@@ -100,9 +100,9 @@ const Hero = () => {
 
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 w-full sm:w-auto mt-2">
               <Link
-                href="#about"
+                href="#projects"
                 scroll={false}
-                onClick={(e) => scrollToSection(e, "about")}
+                onClick={(e) => scrollToSection(e, "projects")}
                 className="w-full sm:w-auto"
               >
                 <MagicButton

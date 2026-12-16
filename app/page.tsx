@@ -31,8 +31,6 @@ const Home = () => {
         <Experience />
         <Approach />
         <Footer />
-        {/* <LottieIcon />
-        <DownloadCVButton /> */}
         <WhatsAppButton />
       </div>
     </main>
