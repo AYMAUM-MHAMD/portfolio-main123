@@ -82,7 +82,7 @@ export const projects = [
     id: 1,
     title: "منصة تجارة إلكترونية — Next.js",
     des: "متجر إلكتروني ديناميكي بواجهة Next.js سريعة ومحرك خلفي للمنتجات والطلبات، مع دعم المخزون وبوابات الدفع والشحن وتجربة شراء سلسة.",
-    img: "/ecommerce-store.JPEG",
+    img: "/ecommerce-store.jpeg",
     iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/dock.svg", "/fm.svg"],
     link: "#contact",
   },
@@ -90,7 +90,7 @@ export const projects = [
     id: 2,
     title: "تطبيق تسوق للجوال — React Native",
     des: "تطبيق تجارة إلكترونية لنظامي iOS و Android مرتبط لحظياً بالمتجر والمخزون عبر Node.js و GraphQL مع إشعارات فورية وتتبع الطلبات.",
-    img: "/mobile-shopping-app.JPEG",
+    img: "/mobile-shopping-app.jpeg",
     iconLists: ["/re.svg", "/ts.svg", "/tail.svg", "/stream.svg", "/c.svg"],
     link: "#contact",
   },
@@ -98,7 +98,7 @@ export const projects = [
     id: 3,
     title: "إدارة متاجر ومخزون — Node.js",
     des: "نظام خلفي ولوحة إدارة لمتابعة الطلبات والفروع والمخزون والأسعار في الوقت الفعلي بقاعدة بيانات PostgreSQL وصلاحيات منظمة.",
-    img: "/inventory-dashboard.JPEG",
+    img: "/inventory-dashboard.jpeg",
     iconLists: ["/next.svg", "/ts.svg", "/tail.svg", "/dock.svg", "/c.svg"],
     link: "#contact",
   },
@@ -106,7 +106,7 @@ export const projects = [
     id: 4,
     title: "موقع ديناميكي للأعمال — Next.js",
     des: "موقع ويب ديناميكي متجاوب بـ Next.js و Tailwind CSS لإبراز الخدمات والمنتجات وتحويل الزوار إلى عملاء مع أداء عالٍ وتوافق RTL.",
-    img: "/dynamic-business-web.JPEG",
+    img: "/dynamic-business-web.jpeg",
     iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/three.svg", "/gsap.svg"],
     link: "#contact",
   },
@@ -118,28 +118,24 @@ export const testimonials = [
       "أنجز أيمن متجرنا الإلكتروني بكفاءة عالية وسرعة استجابة ممتازة، وضبط تجربة الشراء وطرق الدفع المحلية بما يناسب عملاءنا في ليبيا.",
     name: "محمود الفيتوري",
     title: "صاحب متجر إلكتروني — بنغازي",
-    img: "/avatar/Mahmoud Al-Fitouri.png",
   },
   {
     quote:
       "فهم أيمن تفاصيل عملنا من أول جلسة وحوّل فكرتنا إلى منصة متكاملة بواجهة عصرية سلسة وأداء سريع على الجوال والكمبيوتر.",
     name: "سالم الزوي",
     title: "مدير مشروع تجاري — طرابلس",
-    img: "/avatar/Salem Al-Zawi.png",
   },
   {
     quote:
       "تعاون مريح والتزام واضح بالمواعيد؛ بنى لنا نظام إدارة ومتابعة طلبات ومخزون ساعد فريقنا على تنظيم العمل وتقليل الأخطاء اليومية.",
     name: "عمر المنصوري",
     title: "مسؤول عمليات — مصراتة",
-    img: "/avatar/Omar Al-Mansouri.png",
   },
   {
     quote:
       "أعجبنا حرص أيمن على التفاصيل والوضوح الفني في كل مرحلة؛ سلمنا موقعاً تعريفياً سريعاً ومنسقاً بالكامل باللغة العربية يعكس هوية مكتبنا.",
     name: "طارق الشريف",
     title: "مدير مكتب خدمات — بنغازي",
-    img: "/avatar/Tariq Al-Sharif.png",
   },
   {
     quote:
