@@ -7,17 +7,15 @@ const Approach = () => {
   return (
     <section className="w-full py-20">
       <h1 className="heading">
-        My <span className="text-purple">approach</span>
+        منهجية <span className="text-purple">العمل</span>
       </h1>
       {/* remove bg-white dark:bg-black */}
       <div className="my-20 flex flex-col lg:flex-row items-center justify-center w-full gap-4">
         {/* add des prop */}
         <Card
-          title="Planning & Strategy"
-          icon={<AceternityIcon order="Phase 1" />}
-          des="We'll collaborate to map out your website's goals, target audience, 
-          and key functionalities. We'll discuss things like site structure, 
-          navigation, and content requirements."
+          title="التخطيط وبناء الاستراتيجية"
+          icon={<AceternityIcon order="المرحلة 1" />}
+          des="نبدأ بفهم أهداف مشروعك والجمهور المستهدف وتحديد البنية التقنية الأنسب (سواء Next.js أو Vendure أو React Native)، مع رسم خريطة واضحة للصفحات وتجربة المستخدم."
         >
           <CanvasRevealEffect
             animationSpeed={5.1}
@@ -26,11 +24,9 @@ const Approach = () => {
           />
         </Card>
         <Card
-          title="Development & Progress Update"
-          icon={<AceternityIcon order="Phase 2" />}
-          des="Once we agree on the plan, I cue my lofi playlist and dive into
-          coding. From initial sketches to polished code, I keep you updated
-          every step of the way."
+          title="التطوير والمتابعة المستمرة"
+          icon={<AceternityIcon order="المرحلة 2" />}
+          des="بعد اعتماد الخطة، أبدأ ببناء الواجهات والخدمات الخلفية وقواعد البيانات مع Node.js و PostgreSQL، مع إبقائك على اطلاع مستمر بالتقدم في كل مرحلة خطوة بخطوة."
         >
           <CanvasRevealEffect
             animationSpeed={3}
@@ -48,11 +44,9 @@ const Approach = () => {
           {/* <div className="absolute inset-0 [mask-image:radial-gradient(400px_at_center,white,transparent)] bg-black/50 dark:bg-black/90" /> */}
         </Card>
         <Card
-          title="Development & Launch"
-          icon={<AceternityIcon order="Phase 3" />}
-          des="This is where the magic happens! Based on the approved design, 
-          I'll translate everything into functional code, building your website
-          from the ground up."
+          title="الاختبار والإطلاق النهائي"
+          icon={<AceternityIcon order="المرحلة 3" />}
+          des="مرحلة التحقق الشامل من الأداء والأمان وربط بوابات الدفع والشحن، وصولاً إلى إطلاق متجرك أو تطبيقك بشكل مستقر وجاهز للنمو والتوسع."
         >
           <CanvasRevealEffect
             animationSpeed={3}

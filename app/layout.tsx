@@ -1,15 +1,24 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { IBM_Plex_Sans_Arabic, Inter } from "next/font/google";
 
 import "./globals.css";
 import { ThemeProvider } from "./provider";
 
-const inter = Inter({ subsets: ["latin"] });
+const ibmPlexSansArabic = IBM_Plex_Sans_Arabic({
+  subsets: ["arabic", "latin"],
+  weight: ["300", "400", "500", "600", "700"],
+  variable: "--font-arabic",
+});
+
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--font-inter",
+});
 
 export const metadata: Metadata = {
-  title: "Ayman Al-Darsi | Full-Stack Developer",
+  title: "أيمن الدرسي | مطور برمجيات متكامل (Full-Stack)",
   description:
-    "My portfolio of full-stack projects in fully integrated e-commerce platforms",
+    "معرض أعمالي في تطوير تطبيقات الويب والموبايل والمنصات والمتاجر الإلكترونية المتكاملة باستخدام Next.js و React Native و Node.js و PostgreSQL و Vendure.",
 };
 
 export default function RootLayout({
@@ -18,11 +27,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="ar" dir="rtl" suppressHydrationWarning>
       <head>
         <link rel="icon" href="/icon.png?v=1" type="image/png" />
       </head>
-      <body className={inter.className}>
+      <body
+        className={`${ibmPlexSansArabic.className} ${ibmPlexSansArabic.variable} ${inter.variable}`}
+      >
         <ThemeProvider
           attribute="class"
           defaultTheme="dark"

@@ -1,14 +1,24 @@
+// ثوابت روابط التواصل والشبكات الاجتماعية — عدّل الروابط هنا بسهولة لتنعكس على الموقع بالكامل
+export const SOCIAL_LINKS = {
+  email: "aemnaldrce@gmail.com",
+  mailto: "mailto:aemnaldrce@gmail.com",
+  whatsappNumber: "+2180942916354",
+  whatsapp: "https://api.whatsapp.com/send?phone=+2180942916354",
+  facebook: "https://www.facebook.com/aemnaldrc",
+  messenger: "https://m.me/aemnaldrc",
+} as const;
+
 export const navItems = [
-  { name: "About", link: "#about" },
-  { name: "Projects", link: "#projects" },
-  { name: "Testimonials", link: "#testimonials" },
-  { name: "Contact", link: "#contact" },
+  { name: "نبذة عني", link: "#about" },
+  { name: "المشاريع", link: "#projects" },
+  { name: "آراء العملاء", link: "#testimonials" },
+  { name: "تواصل معي", link: "#contact" },
 ];
 
 export const gridItems = [
   {
     id: 1,
-    title: "I prioritize client collaboration, fostering open communication ",
+    title: "أُعطي الأولوية للتعاون المباشر مع العملاء وبناء تواصل واضح ومستمر",
     description: "",
     className: "lg:col-span-3 md:col-span-6 md:row-span-4 lg:min-h-[60vh]",
     imgClassName: "w-full h-full",
@@ -18,7 +28,7 @@ export const gridItems = [
   },
   {
     id: 2,
-    title: "I'm very flexible with time zone communications",
+    title: "مرونة عالية في التواصل والعمل عن بُعد عبر مختلف المناطق الزمنية",
     description: "",
     className: "lg:col-span-2 md:col-span-3 md:row-span-2",
     imgClassName: "",
@@ -28,8 +38,8 @@ export const gridItems = [
   },
   {
     id: 3,
-    title: "My tech stack",
-    description: "I constantly try to improve",
+    title: "تقنياتي الأساسية",
+    description: "أواكب التطوير المستمر",
     className: "lg:col-span-2 md:col-span-3 md:row-span-2",
     imgClassName: "",
     titleClassName: "justify-center",
@@ -38,28 +48,27 @@ export const gridItems = [
   },
   {
     id: 4,
-    title: "Tech enthusiast with a passion for development.",
+    title: "شغوف بهندسة البرمجيات وبناء الأنظمة الرقمية المتكاملة.",
     description: "",
     className: "lg:col-span-2 md:col-span-3 md:row-span-1",
-    imgClassName: "",
+    imgClassName: "w-full h-full",
     titleClassName: "justify-start",
     img: "/grid.svg",
     spareImg: "/b4.svg",
   },
-
   {
     id: 5,
-    title: "Currently building a JS Animation library",
-    description: "The Inside Scoop",
+    title: "أعمل حالياً على تطوير بنية متاجر إلكترونية عالية الأداء",
+    description: "نظرة من الداخل",
     className: "md:col-span-3 md:row-span-2",
-    imgClassName: "absolute right-0 bottom-0 md:w-96 w-60",
+    imgClassName: "absolute left-0 bottom-0 md:w-96 w-60 h-auto",
     titleClassName: "justify-center md:justify-start lg:justify-center",
     img: "/b5.svg",
     spareImg: "/grid.svg",
   },
   {
     id: 6,
-    title: "Do you want to start a project together?",
+    title: "هل تود أن نبدأ العمل على مشروعك القادم معاً؟",
     description: "",
     className: "lg:col-span-2 md:col-span-3 md:row-span-1",
     imgClassName: "",
@@ -72,73 +81,73 @@ export const gridItems = [
 export const projects = [
   {
     id: 1,
-    title: "3D Solar System Planets to Explore",
-    des: "Explore the wonders of our solar system with this captivating 3D simulation of the planets using Three.js.",
+    title: "منصة تجارة إلكترونية متكاملة — Next.js و Vendure",
+    des: "متجر إلكتروني متعدد البائعين بواجهة Next.js سريعة ومحرك Vendure خلفي مدعوم بقاعدة بيانات PostgreSQL وبوابات الدفع والشحن.",
     img: "/p1.svg",
-    iconLists: ["/re.svg", "/tail.svg", "/ts.svg", "/three.svg", "/fm.svg"],
-    link: "/ui.earth.com",
+    iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/dock.svg", "/fm.svg"],
+    link: "#contact",
   },
   {
     id: 2,
-    title: "Yoom - Video Conferencing App",
-    des: "Simplify your video conferencing experience with Yoom. Seamlessly connect with colleagues and friends.",
+    title: "تطبيق تسوق للموبايل — React Native و Node.js",
+    des: "تطبيق متكامل لنظامي iOS و Android مرتبط لحظياً بالمتجر والمخزون عبر Node.js و GraphQL مع إشعارات فورية وتتبع الطلبات.",
     img: "/p2.svg",
-    iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/stream.svg", "/c.svg"],
-    link: "/ui.yoom.com",
+    iconLists: ["/re.svg", "/ts.svg", "/tail.svg", "/stream.svg", "/c.svg"],
+    link: "#contact",
   },
   {
     id: 3,
-    title: "AI Image SaaS - Canva Application",
-    des: "A REAL Software-as-a-Service app with AI features and a payments and credits system using the latest tech stack.",
+    title: "نظام إدارة الطلبات والمخزون — Node.js و PostgreSQL",
+    des: "لوحة تحكم احترافية لإدارة المنتجات والفواتير والتقارير المالية بصلاحيات متقدمة وأداء مستقر لقواعد البيانات الكبيرة.",
     img: "/p3.svg",
-    iconLists: ["/re.svg", "/tail.svg", "/ts.svg", "/three.svg", "/c.svg"],
-    link: "/ui.aiimg.com",
+    iconLists: ["/next.svg", "/ts.svg", "/tail.svg", "/dock.svg", "/c.svg"],
+    link: "#contact",
   },
   {
     id: 4,
-    title: "Animated Apple Iphone 3D Website",
-    des: "Recreated the Apple iPhone 15 Pro website, combining GSAP animations and Three.js 3D effects..",
+    title: "واجهة متجر تفاعلية ثلاثية الأبعاد — Next.js و Three.js",
+    des: "تجربة عرض منتجات تفاعلية عالية السلاسة تجمع بين رسوميات Three.js وحركات GSAP مع تحسين كامل للسرعة وتجربة المستخدم.",
     img: "/p4.svg",
     iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/three.svg", "/gsap.svg"],
-    link: "/ui.apple.com",
+    link: "#contact",
   },
 ];
 
 export const testimonials = [
   {
     quote:
-      "Ayman saved my entire project! His expertise in Next.js and Vendure was crucial to the success of our store. Professional work and great responsiveness.",
-    name: "Jason Martinez",
-    title: "",
-    img: "./avatar/Jason Martinez.png",
+      "أنقذ أيمن مشروعنا بالكامل! خبرته العميقة في Next.js و Vendure كانت عاملاً حاسماً في نجاح متجرنا الإلكتروني. عمل احترافي وسرعة استجابة رائعة.",
+    name: "جيسون مارتينيز",
+    title: "مؤسس متجر إلكتروني",
+    img: "/avatar/Jason Martinez.png",
   },
   {
     quote:
-      "Working with Ayman was seamless and professional. He was able to transform our idea into a fully-fledged online store using the latest technologies.",
-    name: "Alison Wright",
-    title: "",
-    img: "./avatar/Alison Wright.png",
+      "كان العمل مع أيمن سلساً واحترافياً للغاية. استطاع تحويل فكرتنا إلى متجر إلكتروني متكامل بأحدث التقنيات وبأداء ممتاز.",
+    name: "أليسون رايت",
+    title: "مديرة مشاريع رقمية",
+    img: "/avatar/Alison Wright.png",
   },
   {
     quote:
-      "Ayman is talented and skilled. He built us a professional mobile app using React Native and seamlessly integrated it into our store.",
-    name: "Daniel Hoover",
-    title: "",
-    img: "./avatar/Daniel Hoover.png",
+      "أيمن مطور موهوب ومتمرس؛ بنى لنا تطبيق موبايل احترافياً باستخدام React Native وربطه بسلاسة تامة مع متجرنا ونظام الطلبات.",
+    name: "دانيال هوفر",
+    title: "رائد أعمال تقني",
+    img: "/avatar/Daniel Hoover.png",
   },
   {
     quote:
-      "Ayman blew our mind with the quality of the code and the speed of implementation. He was able to manage a large project using Next.js and Vendure with professionalism.",
-    name: "Megan Stone",
-    title: "",
-    img: "./avatar/Megan Stone.png",
+      "أبهرنا أيمن بجودة الكود وسرعة التنفيذ. تمكن من إدارة مشروع ضخم باستخدام Next.js و Vendure باحترافية عالية والتزام كامل بالموعد.",
+    name: "ميغان ستون",
+    title: "مديرة العمليات التقنية",
+    img: "/avatar/Megan Stone.png",
   },
   {
     quote:
-      "Our experience with Ayman was beyond excellent. He quickly understood our needs and provided powerful technical solutions that helped expand our business.",
-    name: "Christopher Black",
-    title: "",
-    img: "./avatar/Christopher Black.png",
+      "تجربتنا مع أيمن فاقت كل التوقعات. فهم متطلباتنا بسرعة وقدّم حلولاً برمجية قوية في Node.js و PostgreSQL ساعدت في توسع أعمالنا.",
+    name: "كريستوفر بلاك",
+    title: "مدير تطوير الأعمال",
+    img: "/avatar/Christopher Black.png",
   },
 ];
 
@@ -178,29 +187,29 @@ export const companies = [
 export const workExperience = [
   {
     id: 1,
-    title: "E-commerce Development - Next.js and vendure",
-    desc: "I build modern US stores using Next.js, For large projects, I rely on Vendure with the backend deployed on AWS.",
+    title: "تطوير المتاجر الإلكترونية — Next.js و Vendure",
+    desc: "بناء متاجر إلكترونية حديثة وعالية الأداء باستخدام Next.js، والاعتماد على Vendure و PostgreSQL للأنظمة الكبيرة مع النشر على السحابة.",
     className: "md:col-span-2",
     thumbnail: "/exp1.svg",
   },
   {
     id: 2,
-    title: "Mobile Applications - React Native",
-    desc: "I develop integrated iOS and Android apps that seamlessly integrate with large e-commerce stores.",
-    className: "md:col-span-2", // change to md:col-span-2
+    title: "تطوير تطبيقات الموبايل — React Native",
+    desc: "تصميم وبرمجة تطبيقات متكاملة لنظامي iOS و Android ترتبط بسلاسة مع المتاجر الإلكترونية والخدمات الخلفية عبر Node.js.",
+    className: "md:col-span-2",
     thumbnail: "/exp2.svg",
   },
   {
     id: 3,
-    title: "Freelance Projects - Integrated Stores",
-    desc: "From concept to launch: designing with Figma, developing Next.js, and integrating global payment and shipping solutions.",
-    className: "md:col-span-2", // change to md:col-span-2
+    title: "مشاريع متكاملة — من الفكرة إلى الإطلاق",
+    desc: "تنفيذ حلول التجارة الإلكترونية الشاملة: تصميم الواجهات، تطوير البنية الخلفية، وربط بوابات الدفع الإلكتروني وشركات الشحن.",
+    className: "md:col-span-2",
     thumbnail: "/exp3.svg",
   },
   {
     id: 4,
-    title: "Front-End Development Leading - React and TailwindCSS",
-    desc: "I lead the development of professional, high-performance front-ends for large and complex projects.",
+    title: "قيادة تطوير الواجهات الأمامية — React و Tailwind CSS",
+    desc: "قيادة تطوير واجهات مستخدم احترافية متجاوبة وسريعة للمنصات المعقدة مع الالتزام بأفضل معايير الكود والأداء.",
     className: "md:col-span-2",
     thumbnail: "/exp4.svg",
   },
@@ -209,22 +218,26 @@ export const workExperience = [
 export const socialMedia = [
   {
     id: 1,
+    name: "البريد الإلكتروني",
     img: "/gmail.svg",
-    link: "mailto:aemnaldrce@gmail.com",
+    link: SOCIAL_LINKS.mailto,
   },
   {
     id: 2,
+    name: "واتساب",
     img: "/WhatsAppp.svg",
-    link: "https://api.whatsapp.com/send?phone=+2180942916354",
+    link: SOCIAL_LINKS.whatsapp,
   },
   {
     id: 3,
+    name: "صفحة فيسبوك",
     img: "/Facebook.svg",
-    link: "https://www.facebook.com/aemnaldrc",
+    link: SOCIAL_LINKS.facebook,
   },
   {
     id: 4,
+    name: "ماسنجر",
     img: "/Messanger.svg",
-    link: "https://m.me/aemnaldrc",
+    link: SOCIAL_LINKS.messenger,
   },
 ];

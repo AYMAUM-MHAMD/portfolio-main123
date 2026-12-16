@@ -26,6 +26,9 @@ const config = {
       },
     },
     extend: {
+      fontFamily: {
+        sans: ["var(--font-arabic)", "var(--font-inter)", "sans-serif"],
+      },
       colors: {
         black: {
           DEFAULT: "#000",

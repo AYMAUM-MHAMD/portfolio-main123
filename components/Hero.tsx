@@ -43,8 +43,8 @@ const Hero = () => {
 
       <div className="flex justify-center relative my-20 z-10">
         <div className="max-w-[89vw] md:max-w-2xl lg:max-w-[60vw] flex flex-col items-center justify-center">
-          <p className="uppercase tracking-widest text-xs text-center text-blue-100 max-w-80">
-            Dynamic Web Magic with Next.js
+          <p className="text-xs sm:text-sm text-center text-blue-100 max-w-96">
+            تجارب ويب ديناميكية متطورة باستخدام <span dir="ltr">Next.js</span>
           </p>
 
           {/**
@@ -53,12 +53,16 @@ const Hero = () => {
            *  change md:text-6xl, add more responsive code
            */}
           <TextGenerateEffect
-            words="Transforming Concepts into Seamless User Experiences"
-            className="text-center text-[40px] md:text-5xl lg:text-6xl"
+            words="تحويل الأفكار إلى تجارب مستخدم سلسة ومبتكرة"
+            className="text-center text-[36px] md:text-5xl lg:text-6xl"
           />
 
-          <p className="text-center md:tracking-wider mb-4 text-sm md:text-lg lg:text-2xl">
-            Hi! I&apos;m Ayman, a Full Stack Developer.
+          <p className="text-center mb-4 text-sm md:text-lg lg:text-2xl leading-relaxed">
+            مرحباً! أنا أيمن، مطور برمجيات متكامل{" "}
+            <span dir="ltr" className="text-purple font-semibold">
+              (Full-Stack)
+            </span>
+            .
           </p>
           <Link
             href="#about"
@@ -75,8 +79,8 @@ const Hero = () => {
             }}
           >
             <MagicButton
-              title="Show my work"
-              icon={<FaLocationArrow />}
+              title="استعرض أعمالي"
+              icon={<FaLocationArrow className="rtl:-scale-x-100" />}
               position="right"
             />
           </Link>

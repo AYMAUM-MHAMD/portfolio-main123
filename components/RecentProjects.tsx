@@ -1,17 +1,20 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import { FaLocationArrow } from "react-icons/fa6";
 
 import { projects } from "@/data";
 import { PinContainer } from "./ui/Pin";
 import ModalProjects from "./ModalProjects"; // استيراد المودال المنفصل
 
+type Project = (typeof projects)[number];
+
 const RecentProjects = () => {
-  const [selectedProject, setSelectedProject] = useState<any>(null);
+  const [selectedProject, setSelectedProject] = useState<Project | null>(null);
   const [isModalOpen, setIsModalOpen] = useState(false);
 
-  const handleOpenModal = (project: any) => {
+  const handleOpenModal = (project: Project) => {
     setSelectedProject(project);
     setIsModalOpen(true);
   };
@@ -24,8 +27,7 @@ const RecentProjects = () => {
   return (
     <div id="projects" className="py-20 scroll-mt-36">
       <h1 className="heading">
-        A small selection of{" "}
-        <span className="text-purple">recent projects</span>
+        مختارات من <span className="text-purple">أحدث المشاريع</span>
       </h1>
 
       <div className="flex flex-wrap items-center justify-center p-4 gap-16 mt-10">
@@ -35,30 +37,34 @@ const RecentProjects = () => {
             onClick={() => handleOpenModal(item)}
             className="cursor-pointer lg:min-h-[32.5rem] h-[25rem] flex items-center justify-center sm:w-96 w-[80vw]"
           >
-            <PinContainer
-              title="/ui.aceternity.com"
-              href="https://twitter.com/mannupaaji"
-            >
+            <PinContainer title="معاينة المشروع" href={item.link}>
               <div className="relative flex items-center justify-center sm:w-96 w-[80vw] overflow-hidden h-[20vh] lg:h-[30vh] mb-10">
                 <div
                   className="relative w-full h-full overflow-hidden lg:rounded-3xl"
                   style={{ backgroundColor: "#13162D" }}
                 >
-                  <img src="/bg.png" alt="bgimg" />
+                  <Image
+                    src="/bg.png"
+                    alt="خلفية بطاقة المشروع"
+                    fill
+                    className="object-cover"
+                  />
                 </div>
-                <img
+                <Image
                   src={item.img}
-                  alt="cover"
-                  className="z-10 absolute bottom-0"
+                  alt={item.title}
+                  width={450}
+                  height={300}
+                  className="z-10 absolute bottom-0 w-auto h-auto max-h-full object-contain"
                 />
               </div>
 
-              <h1 className="font-bold lg:text-2xl md:text-xl text-base line-clamp-1">
+              <h1 className="font-bold lg:text-2xl md:text-xl text-base line-clamp-1 text-start">
                 {item.title}
               </h1>
 
               <p
-                className="lg:text-xl lg:font-normal font-light text-sm line-clamp-2"
+                className="lg:text-lg lg:font-normal font-light text-sm line-clamp-2 text-start leading-relaxed"
                 style={{
                   color: "#BEC1DD",
                   margin: "1vh 0",
@@ -74,19 +80,28 @@ const RecentProjects = () => {
                       key={index}
                       className="border border-white/[.2] rounded-full bg-black lg:w-10 lg:h-10 w-8 h-8 flex justify-center items-center"
                       style={{
-                        transform: `translateX(-${5 * index + 2}px)`,
+                        transform: `translateX(${5 * index + 2}px)`,
                       }}
                     >
-                      <img src={icon} alt={`icon-${index}`} className="p-2" />
+                      <Image
+                        src={icon}
+                        alt={`أيقونة تقنية ${index + 1}`}
+                        width={24}
+                        height={24}
+                        className="w-full h-full object-contain p-2"
+                      />
                     </div>
                   ))}
                 </div>
 
                 <div className="flex justify-center items-center">
-                  <p className="flex lg:text-xl md:text-xs text-sm text-purple">
-                    Check Live Site
+                  <p className="flex lg:text-lg md:text-xs text-sm text-purple">
+                    تفاصيل المشروع
                   </p>
-                  <FaLocationArrow className="ms-3" color="#CBACF9" />
+                  <FaLocationArrow
+                    className="ms-3 rtl:-scale-x-100"
+                    color="#CBACF9"
+                  />
                 </div>
               </div>
             </PinContainer>
